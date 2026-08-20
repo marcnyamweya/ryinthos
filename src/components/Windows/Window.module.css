@@ -1,0 +1,51 @@
+.window {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow:  0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.titlebar {
+  height: 32px;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px 0 8px;
+  background: #2b2f38;
+  color: #fff;
+  font-size: 13px;
+  user-select: none;
+}
+
+.titlebarText {
+    overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.closeButton {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.closeButton:hover {
+  background: #e81123;
+}
+
+.content {
+  flex: 1 1 auto;
+  background: #fff;
+  overflow: auto;
+}
