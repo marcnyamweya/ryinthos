@@ -1,11 +1,11 @@
 .window {
-    position: absolute;
-    display: flex;
-    flex-direction: column;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 6px;
-    overflow: hidden;
-    box-shadow:  0 8px 24px rgba(0, 0, 0, 0.4);
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
 }
 
 .titlebar {
@@ -22,7 +22,7 @@
 }
 
 .titlebarText {
-    overflow: hidden;
+  overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }

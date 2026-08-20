@@ -1,10 +1,10 @@
 "use client";
 
-import { CSSProperties, ReactNode} from "react";
+import { CSSProperties, ReactNode } from "react";
 import styles from "./Window.module.css";
 
 type WindowProps = {
-title: string;
+  title: string;
   x: number;
   y: number;
   width: number;
@@ -16,24 +16,24 @@ title: string;
 };
 
 export default function Window({
-    title,
-    x,
-    y,
+  title,
+  x,
+  y,
+  width,
+  height,
+  zIndex,
+  onClose,
+  onFocus,
+  children,
+}: WindowProps) {
+  const style: CSSProperties = {
+    left: x,
+    top: y,
     width,
     height,
     zIndex,
-    onClose,
-    onFocus,
-    children
-}: WindowProps) {
-    const style: CSSProperties = {
-        left: x,
-        top: y,
-        width,
-        height,
-        zIndex,
-    };
-      return (
+  };
+  return (
     <div className={styles.window} style={style} onMouseDown={onFocus}>
       <div className={styles.titlebar}>
         <span className={styles.titlebarText}>{title}</span>

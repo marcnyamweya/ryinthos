@@ -1,5 +1,5 @@
 export type WindowState = {
-    id: string;
+  id: string;
   title: string;
   x: number;
   y: number;
